@@ -1,0 +1,8 @@
+pillow>=10
+numpy
+imageio-ffmpeg
+rembg[cpu]
+# optional
+# arabic-reshaper
+# python-bidi
+# librosa

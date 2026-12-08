@@ -13,6 +13,7 @@
     "liveagent-code-review@agentic-os-template": true,
     "agentic-os-tools@agentic-os-template": true,
     "motion-studio@agentic-os-template": true,
+    "photo-to-reel@agentic-os-template": true,
     "feature-dev@claude-plugins-official": true,
     "pr-review-toolkit@claude-plugins-official": true,
     "code-simplifier@claude-plugins-official": true,

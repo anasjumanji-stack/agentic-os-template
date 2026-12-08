@@ -110,6 +110,7 @@
 | `liveagent-code-review` | مراجعة PR أو التعديلات المحلية بمراجعين مستقلين | @dev |
 | `agentic-os-tools` | `website-downloader` لحفظ صفحة عامة كمرجع، و`freellmapi` لنماذج مجانية في سكربتاتك، و`montage-studio` استوديو مونتاج: بصمة ستايل أي ريل ← وصفة تراجعها ← نفس المونتاج على فيديوك انت، مع مكتبة ستايلات وفحص إنه ولا لقطة من المرجع دخلت | @commerce، @marketing |
 | `motion-studio` | استوديو موشن من 7 مشاريع مجانية: ShotCraft، librosa للقص على الإيقاع، pixelfx، Manim (يدعم العربي)، React Three Rapier، Blender MCP، Lemo-Opuscar؛ سكربتات مجرّبة ومعها مهارتا `pixelfx` و`lemo-opuscar` | @marketing |
+| `photo-to-reel` | حوّل صورة المنتج إلى ريلز/تيك توك/شورتس مجاناً وبدون إنترنت: قص الخلفية، 8 مشاهد، 8 حركات كاميرا، عنوان وسعر وزر شراء بالعربي أو الإنجليزي، كل المقاسات. [عرض وشرح](plugins/photo-to-reel/README.md) | @marketing، @commerce |
 | إضافات رسمية | `feature-dev`، `pr-review-toolkit`، `code-simplifier`، `code-review`، `commit-commands`، `agent-sdk-dev`، `plugin-dev`، `champion-kit`، `math-proof`، ومعها 17 وكيلاً فرعياً | @dev وغيره |
 
 **متوقفة عمداً** لأن فيها hooks تعمل مع كل رسالة: `code-modernization`، `security-guidance`، `hookify`، `ralph-loop`.

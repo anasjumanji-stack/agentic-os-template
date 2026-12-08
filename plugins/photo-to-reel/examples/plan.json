@@ -1,0 +1,16 @@
+{
+  "size": "reel",
+  "style": "studio",
+  "hook": "Cold for 24 hours",
+  "cta": "Shop now",
+  "sub": "free shipping",
+  "price": "$24",
+  "scenes": [
+    {"photo": "bottle.png", "template": "reveal", "duration": 2.4},
+    {"photo": "bottle.png", "template": "closeup", "duration": 2.4, "text": "Steel, double wall"},
+    {"photo": "bottle.png", "template": "float", "duration": 2.4, "style": "desert", "text": "Made for the desert"},
+    {"photo": "bottle.png", "template": "orbit", "duration": 2.8, "style": "night"}
+  ],
+  "caption": "One bottle, four looks, zero photo shoots.",
+  "hashtags": ["#productvideo", "#ecommerce", "#reels"]
+}

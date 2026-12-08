@@ -42,6 +42,7 @@ These are public Claude Code skills; install the ones you need.
 | Reading results (ROAS, CPA, engagement) | `campaign-analytics`, `social-media-analyzer` |
 | Buyer psychology for a headline or offer | `marketing-psychology` |
 | Product video with generated media, voice and captions | `hypit` (needs the Hypit CLI installed) |
+| Product video from photos: reel/TikTok/Short or video ad from product photos, animate a photo, staged product photo, store videos with hook, price and CTA (Arabic OK) | `photo-to-reel` (local, free; `--preview` sheet to check before delivering; caption + hashtags file). Never post without the owner's yes |
 | Motion graphics: beat-synced reels from clips/photos, product promo shots, pixel effects, explainer animation, 3D physics logo drop, Blender product turntable, short film in a named style | `motion-studio` (router over ShotCraft, librosa, pixelfx, Manim, React Three Rapier, Blender MCP, Lemo-Opuscar). On a weak machine: previews only (`-ql`, `--preview true`), full renders one at a time |
 | Edit the owner's OWN footage (talking to camera, product clips) in a reel's editing style; reuse a saved style on every new video | `montage-studio` (style fingerprint → recipe the owner approves → FFmpeg render with silence cuts, punch-in zooms, b-roll, grade, ducked music, word-by-word captions → style score + originality check). On a weak machine: `--draft` first, one render at a time |
 | Save a competitor's public page to study its layout and offer | `website-downloader` (reference only, never copy their text, photos or design) |

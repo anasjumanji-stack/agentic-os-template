@@ -31,6 +31,11 @@
       "name": "motion-studio",
       "source": "./plugins/motion-studio",
       "description": "Motion studio from 7 free GitHub tools: ShotCraft, librosa beat cuts, pixelfx, Manim, React Three Rapier, Blender MCP, Lemo-Opuscar. Router skill with tested scripts plus the pixelfx and lemo-opuscar skills."
+    },
+    {
+      "name": "photo-to-reel",
+      "source": "./plugins/photo-to-reel",
+      "description": "Turn product photos into Reels, TikToks and Shorts: cutout, staged scene, camera moves, Arabic/English hook, price and CTA. Free and local."
     }
   ]
 }
