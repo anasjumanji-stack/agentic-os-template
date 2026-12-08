@@ -126,6 +126,12 @@ Get-ChildItem raw\*.mp4 | ForEach-Object { python <skill>\scripts\make_recipe.py
 ```
 Review each `recipe_review.md`, then render them one by one.
 
+**Where styles live.** Default `~/.montage-studio/styles`. Inside agentic-os point the library at
+the repo so styles are backed up with it: `$env:MONTAGE_STYLES="data\montage-styles"` (PowerShell)
+or `export MONTAGE_STYLES=data/montage-styles`. In a cloud chat the home folder does not last:
+save the style JSON into the attached agentic-os repo's `data/montage-styles/` (or send the file to
+the owner), and pass its path to `--style` next time.
+
 ## Limits (say them plainly)
 
 - It copies **editing** style: rhythm, zooms, cuts, grade, captions, sound levels. Effects that need
