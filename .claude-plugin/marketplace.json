@@ -25,7 +25,7 @@
     {
       "name": "agentic-os-tools",
       "source": "./plugins/agentic-os-tools",
-      "description": "website-downloader and freellmapi skills."
+      "description": "website-downloader, freellmapi and montage-studio (edit your own video in any reel's editing style) skills."
     },
     {
       "name": "motion-studio",

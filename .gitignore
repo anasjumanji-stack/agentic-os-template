@@ -10,3 +10,7 @@ desktop.ini
 .DS_Store
 *.orig
 *.bak
+
+# Python caches
+__pycache__/
+*.pyc

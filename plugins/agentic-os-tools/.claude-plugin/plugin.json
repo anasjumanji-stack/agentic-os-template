@@ -1,6 +1,6 @@
 {
   "name": "agentic-os-tools",
-  "description": "Owner's own skills: website-downloader (mirror public pages with wget for reference or backup) and freellmapi (free-tier LLM router for personal scripts and bots).",
-  "version": "1.0.0",
+  "description": "Owner's own skills: website-downloader (mirror public pages with wget for reference or backup), freellmapi (free-tier LLM router for personal scripts and bots) and montage-studio (reel montage studio: style fingerprint of any reel, an edit recipe the owner approves, FFmpeg render of the owner's own footage, style score and originality guard, reusable style library).",
+  "version": "1.1.0",
   "license": "MIT"
 }

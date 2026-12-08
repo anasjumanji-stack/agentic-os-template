@@ -108,7 +108,7 @@
 | `linkedin-agent` | 11 مهارة LinkedIn (`li-*`): الملف الشخصي، المنشورات، التعليقات، الرسائل، الخطة الأسبوعية، وفحص أن النص لا يبدو آلياً | @jobs، @marketing |
 | `hypit` | إنتاج فيديو قصير بالذكاء الاصطناعي (يحتاج Hypit CLI) | @marketing |
 | `liveagent-code-review` | مراجعة PR أو التعديلات المحلية بمراجعين مستقلين | @dev |
-| `agentic-os-tools` | `website-downloader` لحفظ صفحة عامة كمرجع، و`freellmapi` لنماذج مجانية في سكربتاتك | @commerce، @marketing |
+| `agentic-os-tools` | `website-downloader` لحفظ صفحة عامة كمرجع، و`freellmapi` لنماذج مجانية في سكربتاتك، و`montage-studio` استوديو مونتاج: بصمة ستايل أي ريل ← وصفة تراجعها ← نفس المونتاج على فيديوك انت، مع مكتبة ستايلات وفحص إنه ولا لقطة من المرجع دخلت | @commerce، @marketing |
 | `motion-studio` | استوديو موشن من 7 مشاريع مجانية: ShotCraft، librosa للقص على الإيقاع، pixelfx، Manim (يدعم العربي)، React Three Rapier، Blender MCP، Lemo-Opuscar؛ سكربتات مجرّبة ومعها مهارتا `pixelfx` و`lemo-opuscar` | @marketing |
 | إضافات رسمية | `feature-dev`، `pr-review-toolkit`، `code-simplifier`، `code-review`، `commit-commands`، `agent-sdk-dev`، `plugin-dev`، `champion-kit`، `math-proof`، ومعها 17 وكيلاً فرعياً | @dev وغيره |
 

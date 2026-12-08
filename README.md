@@ -116,7 +116,7 @@ enables the plugins below once you trust the folder in Claude Code.
 | `linkedin-agent` (`plugins/`) | 11 LinkedIn skills: `li-profile` `li-post` `li-comment` `li-dm` `li-reply` `li-inbox` `li-plan` `li-carousel` `li-repurpose` `li-audit` `li-human` | @jobs, @marketing |
 | `hypit` (`plugins/`) | AI short-video production (needs the Hypit CLI) | @marketing |
 | `liveagent-code-review` (`plugins/`) | Parallel PR / working-tree review | @dev |
-| `agentic-os-tools` (`plugins/`) | `website-downloader` (save a public page for reference) and `freellmapi` (free-tier LLM router for your own scripts) | @commerce, @marketing |
+| `agentic-os-tools` (`plugins/`) | `website-downloader` (save a public page for reference), `freellmapi` (free-tier LLM router for your own scripts) and `montage-studio` (edit your own video in any reel's editing style: style fingerprint → recipe you approve → FFmpeg render → style score + originality check, with a reusable style library) | @commerce, @marketing |
 | `motion-studio` (`plugins/`) | Motion studio from 7 free GitHub tools: Video ShotCraft, librosa beat cuts, pixelfx effects, Manim explainers (Arabic OK), React Three Rapier physics, Blender MCP turntables, Lemo-Opuscar film styles; tested scripts + the `pixelfx` and `lemo-opuscar` skills | @marketing |
 | `feature-dev` (official) | `/feature-dev` + `code-explorer`, `code-architect`, `code-reviewer` subagents | @dev |
 | `pr-review-toolkit` (official) | `/review-pr` + `code-reviewer`, `code-simplifier`, `comment-analyzer`, `pr-test-analyzer`, `silent-failure-hunter`, `type-design-analyzer` | @dev |
