@@ -55,7 +55,8 @@ Subagents those bring: code-explorer, code-architect, code-reviewer, code-simpli
 comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer,
 agent-sdk-verifier-py, agent-sdk-verifier-ts, agent-creator, plugin-validator, skill-reviewer,
 repo-scout, math-proof-judge, math-proof-worker, math-proof-worker-deep.
-`.mcp.json` adds the Context7 docs server (optional key in `CONTEXT7_API_KEY`).
+`.mcp.json` adds the Context7 docs server (optional key in `CONTEXT7_API_KEY`), Playwright (headless browser;
+starts only when a tool is called) and Figma (remote server; sign in once with `/mcp`).
 
 Rules: if `data/profile.md` says the machine is weak, hand work to one subagent at a time.
 Plugins with hooks (code-modernization, security-guidance, hookify, ralph-loop) stay off

@@ -129,7 +129,7 @@ Turn one on with `/plugin install <name>@claude-plugins-official`.
 
 **Plugins not showing?** In Claude Code inside this folder run `/plugin marketplace add ./`, then `/reload-plugins`.
 
-**Dev stack:** `.mcp.json` adds Context7 (current library docs; optional `CONTEXT7_API_KEY`).
+**Dev stack:** `.mcp.json` adds Context7 (current library docs; optional `CONTEXT7_API_KEY`), Playwright (headless browser for screenshots and UI tests) and Figma (remote server; sign in once with `/mcp`). On native Windows, wrap the Playwright command as `cmd /c npx ...`.
 Graphify, 21st MCP and Strix are optional installs; see `.claude/skills/dev-stack-setup`.
 **Skill quality check:** `python scripts/skill_lint.py plugins .claude/skills`.
 
@@ -198,7 +198,7 @@ agentic-os-template/
 ├── LICENSE                    MIT
 ├── .claude/settings.json      enables the plugins and subagents
 ├── .claude-plugin/marketplace.json   this repo as a plugin marketplace
-├── .mcp.json                  Context7 docs server
+├── .mcp.json                  Context7, Playwright and Figma
 ├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools
 ├── scripts/skill_lint.py      skill quality check
 ├── agents/                    7 specialist agents
@@ -221,7 +221,7 @@ MIT. See [LICENSE](LICENSE). The skills listed in the catalog belong to their ow
 
 ## Bundled skills
 
-Six Claude Code skills ship in `.claude/skills/` and load automatically when you open this folder in Claude Code:
+Claude Code skills ship in `.claude/skills/` and load automatically when you open this folder in Claude Code:
 
 | Skill | What it does |
 |---|---|
@@ -233,6 +233,28 @@ Six Claude Code skills ship in `.claude/skills/` and load automatically when you
 | `napkin` | A short per-repo runbook of lessons (`.claude/napkin.md`) that never stores secrets |
 
 `founder`, `ponytail` and `napkin` are adapted from MIT-licensed repos by Jake Schincariol, Dietrich Gebert and blader; each folder keeps its `LICENSE`.
+
+### Open-licensed skills added (Dec 2026)
+
+Each folder keeps its upstream licence (`LICENSE` or `LICENSE.txt`).
+
+| Skill | What it does | Source and licence |
+|---|---|---|
+| `impeccable` | Design, critique, audit and polish a frontend; `detect` finds generated-UI tells | pbakaus/impeccable 4.13.1, Apache 2.0 |
+| `emil-design-eng` | Motion and interaction polish: easing, durations, press and hover states, springs | emilkowalski/skills, MIT |
+| `webapp-testing` | Test a local web app with Playwright | anthropics/skills, Apache 2.0 |
+| `agent-browser` | Browser automation CLI for agents | vercel-labs/agent-browser, Apache 2.0 |
+| `web-design-guidelines` | Review UI code against Vercel's interface guidelines | vercel-labs/web-interface-guidelines, MIT |
+| `vercel-composition-patterns`, `vercel-react-native-skills`, `vercel-react-view-transitions` | React composition, React Native and view-transition patterns | vercel-labs/agent-skills, MIT (declared in each skill) |
+| `find-skills` | Find and install skills for a task | vercel-labs/skills, MIT |
+| `code-review-skill` | Code review guidance across many languages and frameworks | awesome-skills, MIT |
+| `domain-modeling`, `grill-me`, `grill-with-docs`, `grilling` | Domain glossary and ADRs; stress-test a plan by relentless questions | mattpocock/skills, MIT |
+| `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use` | Make videos from HTML with HyperFrames, its CLI, its block registry and media | heygen-com/hyperframes, Apache 2.0 |
+| `ffmpeg` | Convert, cut, compress and extract audio and video | digitalsamba/claude-code-video-toolkit, MIT |
+| `reddit-automation` | Find Reddit threads to help in and draft honest, disclosed replies | flowkit-labs/skills, MIT |
+| `academy-guide`, `discernment-nudge` | Point to matching Claude Academy courses; follow-up questions that help check an answer | Anthropic, Apache 2.0 |
+
+For the anti-slop Taste Skill (34 MB kit) install it from its source: `npx skills add Leonxlnx/taste-skill --skill design-taste-frontend`.
 
 To use them in every project: `cp -r .claude/skills/* ~/.claude/skills/`, then restart Claude Code.
 Strix: only scan apps you own or have written permission to test.
