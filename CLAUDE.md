@@ -21,6 +21,7 @@ and do not start background servers, browsers or VMs unless the owner asks.
 | @marketing | agents/marketing.md | Content, campaigns, ad copy | marketing, ad, campaign, post, content, reel, Instagram, TikTok, caption · تسويق, إعلان, حملة, منشور, محتوى, ريلز, كابشن |
 | @commerce | agents/commerce.md | Online selling: dropshipping, eBay, Amazon, importing | dropshipping, product, eBay, Amazon, supplier, import, store · دروبشيبنغ, منتج, مورد, استيراد, متجر |
 | @trading | agents/trading.md | Market data, indicators, backtests (no advice) | trading, indicator, TradingView, Pine, stock, crypto, backtest · تداول, مؤشر, سهم, عملة |
+| @chief | agents/chief.md | Decides for all agents: picks the best option, resolves conflicts, sets priorities | decide, best option, priorities · قرر, قرار, اعمل المناسب, أولويات |
 
 Add, remove or rename agents freely: one row here plus one file in `agents/`.
 
@@ -30,6 +31,9 @@ Add, remove or rename agents freely: one row here plus one file in `agents/`.
 3. Do the work under that agent's constraints.
 4. Append one line per task to `data/daily-logs/<YYYY-MM-DD>.md`: time, agent, what was done.
 5. If nothing matches, answer directly as chief of staff.
+6. When any agent hits a choice with no clear winner, or two agents conflict, hand it to @chief:
+   it decides by its scoring and decision levels, logs it, and returns the task. Do not ask the
+   owner for choices @chief may make alone; ask only for actions that need the owner's yes.
 
 ## Rules for every agent
 - Never send, post, submit, buy, sell or pay for anything without the owner's explicit yes
