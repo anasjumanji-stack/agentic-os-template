@@ -27,6 +27,10 @@ and do not mix in a second one. For library or API code, check current docs with
 | After the change: simplify | `code-simplifier` subagent |
 | Before commit: review | `code-reviewer` subagent; for risky changes also `silent-failure-hunter` and `pr-test-analyzer` |
 | Review a pull request | `/review-pr`, `/code-review`, or the `liveagent-code-review` skill |
+| Design doc for a multi-file feature, reviewed by fresh eyes before code | `/egm:egm-draft` → `/egm:egm-review docs/<doc>.md` (plugin-pack-25) |
+| Keep the change small; review a diff for over-building | `/ponytail:ponytail full` (off by default in this folder), `/ponytail:ponytail-review` |
+| UI looks AI-made | `/unslop:unslop <what to fix>` |
+| Read a library repo, a YouTube tutorial or a docs page | `agent-reach read <url>` |
 | Commit | `/commit` (the owner pushes and deploys) |
 
 ## Constraints

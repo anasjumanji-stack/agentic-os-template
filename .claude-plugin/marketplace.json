@@ -36,6 +36,11 @@
       "name": "photo-to-reel",
       "source": "./plugins/photo-to-reel",
       "description": "Turn product photos into Reels, TikToks and Shorts: cutout, staged scene, camera moves, Arabic/English hook, price and CTA. Free and local."
+    },
+    {
+      "name": "plugin-pack-25",
+      "source": "./plugins/plugin-pack-25",
+      "description": "The 25 free Claude Code plugins from the '25 plugins' reel (Ponytail, Unslop, egm, Agent Reach, Claude Code Setup + 20): router skill, Windows/macOS/Linux installers with tested on/off states, check mode."
     }
   ]
 }
