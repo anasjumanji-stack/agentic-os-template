@@ -72,6 +72,8 @@ fi
 
 if [ $REACH = 1 ]; then
   echo "== agent-reach"
+  add_uv_bin() { for b in "$HOME/.local/bin" "$(uv tool dir --bin 2>/dev/null)"; do [ -n "$b" ] && [ -d "$b" ] && case ":$PATH:" in *":$b:"*) ;; *) PATH="$b:$PATH" ;; esac; done; }
+  add_uv_bin
   if command -v agent-reach >/dev/null 2>&1; then
     echo "ok      agent-reach $(agent-reach version 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{const r=JSON.parse(s);console.log(r.result&&r.result.version||'')}catch(e){console.log(s.trim())}})")"
   elif [ $MODE = check ]; then echo "MISSING agent-reach"; FAIL=1
@@ -79,7 +81,7 @@ if [ $REACH = 1 ]; then
     echo "SKIPPED agent-reach: needs uv. Install uv (https://docs.astral.sh/uv/), then rerun."; FAIL=1
   else
     SRC=$(j x "console.log(p.cli[0].source)")
-    if uv tool install "$SRC" >/dev/null 2>&1 && agent-reach setup >/dev/null 2>&1; then echo "added   agent-reach (default channels: web, github, youtube, bilibili, v2ex)"
+    if uv tool install "$SRC" >/dev/null 2>&1 && add_uv_bin && agent-reach setup >/dev/null 2>&1; then echo "added   agent-reach (default channels: web, github, youtube, bilibili, v2ex)"
     else echo "FAILED  agent-reach install; see docs/troubleshooting.md in its repo"; FAIL=1; fi
   fi
 fi

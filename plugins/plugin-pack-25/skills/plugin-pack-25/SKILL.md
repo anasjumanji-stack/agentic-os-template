@@ -95,6 +95,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -InstallUv   # ev
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Check       # report only
 ```
 macOS / Linux / WSL: `bash scripts/install.sh` or `bash scripts/install.sh --check`.
+Or double-click `scripts\install-windows.cmd` (same as the first line).
 Both are safe to rerun: they add what is missing and put every plugin back in the state pack.json says.
 `-Core` / `--core` skips the off ones; `-NoAgentReach` / `--no-agent-reach` skips Agent Reach.
 

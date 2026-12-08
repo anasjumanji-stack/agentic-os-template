@@ -9,7 +9,7 @@ servers, an account key, or a workflow that clashes with one already in use), an
 | Router skill: which plugin for which task, chains, on/off rules | `skills/plugin-pack-25/SKILL.md` |
 | The 25 with versions, token cost, contents, licences | `skills/plugin-pack-25/references/catalog.md` |
 | One list both installers read | `skills/plugin-pack-25/scripts/pack.json` |
-| Windows installer / checker | `skills/plugin-pack-25/scripts/install.ps1` |
+| Windows installer / checker (double-click `install-windows.cmd`) | `skills/plugin-pack-25/scripts/install.ps1` |
 | macOS / Linux / WSL installer / checker | `skills/plugin-pack-25/scripts/install.sh` |
 | Test: clean install, idempotency, drift repair, hook smoke tests | `tests/test_pack.sh` |
 

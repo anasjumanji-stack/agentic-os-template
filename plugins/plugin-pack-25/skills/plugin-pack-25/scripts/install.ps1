@@ -20,8 +20,15 @@ if (-not ((Has 'python') -or (Has 'py'))) { Write-Host 'note: Python missing; ho
 
 function Json($argsList) {
   $out = & claude @argsList 2>$null
-  if ($LASTEXITCODE -ne 0 -or -not $out) { return @() }
-  return @(($out -join "`n") | ConvertFrom-Json)
+  if ($LASTEXITCODE -ne 0 -or -not $out) { return }
+  # PowerShell 5.1 hands a JSON array over as one object; returning the variable unrolls it in both 5.1 and 7.
+  $parsed = ($out -join "`n") | ConvertFrom-Json
+  return $parsed
+}
+function AddUvBin {
+  $bins = @((Join-Path $HOME '.local\bin'))
+  if (Has 'uv') { $b = (& uv tool dir --bin 2>$null) | Select-Object -First 1; if ($b) { $bins += $b.Trim() } }
+  foreach ($b in $bins) { if ((Test-Path $b) -and (($env:Path -split ';') -notcontains $b)) { $env:Path = $b + ';' + $env:Path } }
 }
 function PluginState($id) {
   $row = Json @('plugin', 'list', '--json') | Where-Object { $_.id -eq $id -and $_.scope -eq 'user' } | Select-Object -First 1
@@ -76,6 +83,7 @@ try {
 
   if (-not $NoAgentReach) {
     Write-Host '== agent-reach'
+    AddUvBin
     if (Has 'agent-reach') {
       $v = (& agent-reach version 2>$null) -join ''
       try { $v = ($v | ConvertFrom-Json).result.version } catch {}
@@ -85,13 +93,15 @@ try {
     else {
       if (-not (Has 'uv') -and $InstallUv) {
         powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-        $env:Path = [Environment]::GetEnvironmentVariable('Path', 'User') + ';' + [Environment]::GetEnvironmentVariable('Path', 'Machine')
+        AddUvBin
       }
       if (-not (Has 'uv')) { Write-Host 'SKIPPED agent-reach: needs uv. Rerun with -InstallUv, or install uv yourself.'; $fail = 1 }
       else {
         & uv tool install $pack.cli[0].source *> $null
-        $env:Path = [Environment]::GetEnvironmentVariable('Path', 'User') + ';' + [Environment]::GetEnvironmentVariable('Path', 'Machine')
-        if ($LASTEXITCODE -eq 0 -and (Has 'agent-reach')) {
+        $ok = ($LASTEXITCODE -eq 0)
+        & uv tool update-shell *> $null   # keeps uv's bin folder on PATH for new terminals
+        AddUvBin
+        if ($ok -and (Has 'agent-reach')) {
           & agent-reach setup *> $null
           if ($LASTEXITCODE -eq 0) { Write-Host 'added   agent-reach (default channels: web, github, youtube, bilibili, v2ex)' }
           else { Write-Host 'FAILED  agent-reach setup; run: agent-reach doctor'; $fail = 1 }
