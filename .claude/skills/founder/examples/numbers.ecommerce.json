@@ -1,0 +1,82 @@
+{
+  "_note": "EXAMPLE ONLY, invented numbers. It shows the cost shape of an online store that ships to the door and takes cash on delivery. Replace every number with a real quote before trusting the result.",
+  "business": "Example online home-goods store in Jordan (invented numbers)",
+  "currency": "JD",
+  "unit": "order",
+  "price": 15.0,
+  "variable": [
+    {
+      "label": "Product cost (landed, per order)",
+      "cost": 6.0
+    },
+    {
+      "label": "Packaging",
+      "cost": 0.3
+    },
+    {
+      "label": "Delivery company fee",
+      "cost": 2.5
+    },
+    {
+      "label": "Failed cash-on-delivery and returns allowance (15% x 4.00)",
+      "cost": 0.6
+    },
+    {
+      "label": "Ads, average cost to win one order",
+      "cost": 2.0
+    },
+    {
+      "label": "Store platform and payment fees",
+      "cost": 0.3
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Store plan and apps",
+      "cost": 35
+    },
+    {
+      "label": "Phone and internet",
+      "cost": 20
+    },
+    {
+      "label": "Part-time packing help",
+      "cost": 120
+    }
+  ],
+  "startup": [
+    {
+      "label": "First inventory",
+      "cost": 1500
+    },
+    {
+      "label": "Product photos and videos",
+      "cost": 150
+    },
+    {
+      "label": "Domain and brand basics",
+      "cost": 50
+    },
+    {
+      "label": "Launch ads",
+      "cost": 300
+    }
+  ],
+  "days_per_month": 30,
+  "capacity_per_day": 25,
+  "plan_per_day": 6,
+  "ramp_per_day": [
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    6,
+    6
+  ]
+}

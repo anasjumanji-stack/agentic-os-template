@@ -221,13 +221,18 @@ MIT. See [LICENSE](LICENSE). The skills listed in the catalog belong to their ow
 
 ## Bundled skills
 
-Three Claude Code skills ship in `.claude/skills/` and load automatically when you open this folder in Claude Code:
+Six Claude Code skills ship in `.claude/skills/` and load automatically when you open this folder in Claude Code:
 
 | Skill | What it does |
 |---|---|
-| `dev-stack-setup` | Install and use Addy Osmani's Agent Skills, Context7, Graphify, 21st MCP and Strix |
+| `dev-stack-setup` | Install and use Addy Osmani's Agent Skills, Context7, Graphify, 21st MCP, Strix, claude-mem (local-only) and the Ponytail plugin |
 | `context7-docs` | Pull current library docs through Context7 instead of writing from memory |
 | `skill-router` | Pick and load the right skills at the start of every task |
+| `founder` | Test a business or a new product before spending: board vote, competitors, a simulated buyer panel, price range, offer, unit economics, marketing, brand, operations, launch, and a plan with a computed verdict. Any currency; buyers can answer in your language |
+| `ponytail` | The smallest complete code change, plus diff review, repo audit and a ledger of deliberate shortcuts |
+| `napkin` | A short per-repo runbook of lessons (`.claude/napkin.md`) that never stores secrets |
+
+`founder`, `ponytail` and `napkin` are adapted from MIT-licensed repos by Jake Schincariol, Dietrich Gebert and blader; each folder keeps its `LICENSE`.
 
 To use them in every project: `cp -r .claude/skills/* ~/.claude/skills/`, then restart Claude Code.
 Strix: only scan apps you own or have written permission to test.
