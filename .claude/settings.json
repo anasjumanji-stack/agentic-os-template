@@ -1,7 +1,10 @@
 {
   "extraKnownMarketplaces": {
     "agentic-os-template": {
-      "source": { "source": "github", "repo": "anasjumanji-stack/agentic-os-template" }
+      "source": {
+        "source": "github",
+        "repo": "anasjumanji-stack/agentic-os-template"
+      }
     }
   },
   "enabledPlugins": {
@@ -9,6 +12,7 @@
     "hypit@agentic-os-template": true,
     "liveagent-code-review@agentic-os-template": true,
     "agentic-os-tools@agentic-os-template": true,
+    "motion-studio@agentic-os-template": true,
     "feature-dev@claude-plugins-official": true,
     "pr-review-toolkit@claude-plugins-official": true,
     "code-simplifier@claude-plugins-official": true,

@@ -117,6 +117,7 @@ enables the plugins below once you trust the folder in Claude Code.
 | `hypit` (`plugins/`) | AI short-video production (needs the Hypit CLI) | @marketing |
 | `liveagent-code-review` (`plugins/`) | Parallel PR / working-tree review | @dev |
 | `agentic-os-tools` (`plugins/`) | `website-downloader` (save a public page for reference) and `freellmapi` (free-tier LLM router for your own scripts) | @commerce, @marketing |
+| `motion-studio` (`plugins/`) | Motion studio from 7 free GitHub tools: Video ShotCraft, librosa beat cuts, pixelfx effects, Manim explainers (Arabic OK), React Three Rapier physics, Blender MCP turntables, Lemo-Opuscar film styles; tested scripts + the `pixelfx` and `lemo-opuscar` skills | @marketing |
 | `feature-dev` (official) | `/feature-dev` + `code-explorer`, `code-architect`, `code-reviewer` subagents | @dev |
 | `pr-review-toolkit` (official) | `/review-pr` + `code-reviewer`, `code-simplifier`, `comment-analyzer`, `pr-test-analyzer`, `silent-failure-hunter`, `type-design-analyzer` | @dev |
 | `code-simplifier`, `code-review`, `commit-commands` (official) | `code-simplifier` subagent, `/code-review`, `/commit` `/commit-push-pr` `/clean_gone` | @dev |
@@ -199,7 +200,7 @@ agentic-os-template/
 ├── .claude/settings.json      enables the plugins and subagents
 ├── .claude-plugin/marketplace.json   this repo as a plugin marketplace
 ├── .mcp.json                  Context7, Playwright and Figma
-├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools
+├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools, motion-studio
 ├── scripts/skill_lint.py      skill quality check
 ├── agents/                    7 specialist agents
 │   ├── jobs.md  study.md  dev.md  chief.md

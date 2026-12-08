@@ -1,11 +1,36 @@
 {
   "name": "agentic-os-template",
-  "owner": { "name": "agentic-os-template contributors" },
-  "metadata": { "description": "Plugins bundled with the Agentic OS template for Claude Code" },
+  "owner": {
+    "name": "agentic-os-template contributors"
+  },
+  "metadata": {
+    "description": "Plugins bundled with the Agentic OS template for Claude Code"
+  },
   "plugins": [
-    { "name": "linkedin-agent", "source": "./plugins/linkedin-agent", "description": "11 LinkedIn skills: posts, comments, replies, profile score, plan, DMs, inbox, carousels, repurposing, audits, humanizer." },
-    { "name": "hypit", "source": "./plugins/hypit", "description": "Short-video direction and production with Hypit." },
-    { "name": "liveagent-code-review", "source": "./plugins/liveagent-code-review", "description": "Parallel PR / working-tree code review." },
-    { "name": "agentic-os-tools", "source": "./plugins/agentic-os-tools", "description": "website-downloader and freellmapi skills." }
+    {
+      "name": "linkedin-agent",
+      "source": "./plugins/linkedin-agent",
+      "description": "11 LinkedIn skills: posts, comments, replies, profile score, plan, DMs, inbox, carousels, repurposing, audits, humanizer."
+    },
+    {
+      "name": "hypit",
+      "source": "./plugins/hypit",
+      "description": "Short-video direction and production with Hypit."
+    },
+    {
+      "name": "liveagent-code-review",
+      "source": "./plugins/liveagent-code-review",
+      "description": "Parallel PR / working-tree code review."
+    },
+    {
+      "name": "agentic-os-tools",
+      "source": "./plugins/agentic-os-tools",
+      "description": "website-downloader and freellmapi skills."
+    },
+    {
+      "name": "motion-studio",
+      "source": "./plugins/motion-studio",
+      "description": "Motion studio from 7 free GitHub tools: ShotCraft, librosa beat cuts, pixelfx, Manim, React Three Rapier, Blender MCP, Lemo-Opuscar. Router skill with tested scripts plus the pixelfx and lemo-opuscar skills."
+    }
   ]
 }
