@@ -1,0 +1,12 @@
+# Secrets never go in this repo (see CLAUDE.md rules)
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.orig
+*.bak
