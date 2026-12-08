@@ -134,3 +134,11 @@
 ## الترخيص
 
 MIT. انظر [LICENSE](LICENSE). المهارات المذكورة في الفهرس ملك لأصحابها.
+
+## المهارات المرفقة
+
+في `.claude/skills/` ثلاث مهارات تُحمَّل تلقائياً عند فتح المجلد في Claude Code:
+`dev-stack-setup` (تركيب Agent Skills و Context7 و Graphify و 21st MCP و Strix)، و`context7-docs` (آخر توثيق للمكتبات)، و`skill-router` (اختيار المهارات المناسبة لكل مهمة).
+
+لاستخدامها في كل المشاريع: `cp -r .claude/skills/* ~/.claude/skills/` ثم أعد تشغيل Claude Code.
+Strix: افحص فقط تطبيقات تملكها أو عندك إذن مكتوب بفحصها.

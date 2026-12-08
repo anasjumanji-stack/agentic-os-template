@@ -176,3 +176,16 @@ agentic-os-template/
 ## License
 
 MIT. See [LICENSE](LICENSE). The skills listed in the catalog belong to their own authors.
+
+## Bundled skills
+
+Three Claude Code skills ship in `.claude/skills/` and load automatically when you open this folder in Claude Code:
+
+| Skill | What it does |
+|---|---|
+| `dev-stack-setup` | Install and use Addy Osmani's Agent Skills, Context7, Graphify, 21st MCP and Strix |
+| `context7-docs` | Pull current library docs through Context7 instead of writing from memory |
+| `skill-router` | Pick and load the right skills at the start of every task |
+
+To use them in every project: `cp -r .claude/skills/* ~/.claude/skills/`, then restart Claude Code.
+Strix: only scan apps you own or have written permission to test.
