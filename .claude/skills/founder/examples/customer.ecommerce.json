@@ -1,0 +1,115 @@
+{
+  "_note": "EXAMPLE ONLY. A target-customer profile for an online store in Jordan, with monthly incomes in JD and answers in Jordanian Arabic.",
+  "business": "Example online home-goods store in Jordan",
+  "target": "Online shoppers in Jordan, 22 to 45, who find products on Instagram, Facebook and TikTok and usually pay cash on delivery",
+  "where": "Jordan, delivery to the door",
+  "currency": "JD",
+  "income_period": "month",
+  "language": "Jordanian Arabic",
+  "age": [
+    22,
+    45
+  ],
+  "names": [
+    "Omar",
+    "Lina",
+    "Yazan",
+    "Rana",
+    "Ahmad",
+    "Dana",
+    "Khaled",
+    "Sara",
+    "Mohammad",
+    "Haya",
+    "Laith",
+    "Noor",
+    "Zaid",
+    "Aya",
+    "Hamza",
+    "Tala",
+    "Yousef",
+    "Leen",
+    "Ali",
+    "Farah",
+    "Mahmoud",
+    "Raghad",
+    "Hasan",
+    "Malak",
+    "Ibrahim",
+    "Jana",
+    "Basel",
+    "Reem",
+    "Tareq",
+    "Shahd"
+  ],
+  "segments": [
+    {
+      "name": "Student or first job",
+      "share": 0.35,
+      "income": [
+        300,
+        600
+      ],
+      "age": [
+        19,
+        27
+      ]
+    },
+    {
+      "name": "Employee running a family home",
+      "share": 0.45,
+      "income": [
+        600,
+        1200
+      ]
+    },
+    {
+      "name": "Higher earner, cares about how the home looks",
+      "share": 0.2,
+      "income": [
+        1200,
+        3000
+      ]
+    }
+  ],
+  "behaviours": [
+    {
+      "name": "Cash on delivery only",
+      "share": 0.25,
+      "how": "Never pays online; wants to see the item before paying."
+    },
+    {
+      "name": "Asks on WhatsApp first",
+      "share": 0.2,
+      "how": "Messages the page with questions before ordering."
+    },
+    {
+      "name": "Buys after a video",
+      "share": 0.2,
+      "how": "Orders when a short video shows the product in a real kitchen."
+    },
+    {
+      "name": "Price comparer",
+      "share": 0.2,
+      "how": "Checks shops and Marketplace before buying anything."
+    },
+    {
+      "name": "Loyal to a local shop",
+      "share": 0.15,
+      "how": "Buys home goods from the same shop near home."
+    }
+  ],
+  "objections": [
+    "بلاقيه أرخص بالمحلات",
+    "شو بضمنلي إنه نفس الصورة؟",
+    "التوصيل بزيد السعر",
+    "إذا ما ناسب الدرج شو بصير؟",
+    "بدي أشوفه بإيدي قبل ما أدفع"
+  ],
+  "habits": [
+    "you scroll Instagram and TikTok in the evening",
+    "you cook at home most days",
+    "you are moving into a new flat",
+    "you buy gifts for friends who just moved"
+  ]
+}

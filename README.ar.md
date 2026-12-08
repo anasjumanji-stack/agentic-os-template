@@ -165,8 +165,11 @@ MIT. انظر [LICENSE](LICENSE). المهارات المذكورة في الف�
 
 ## المهارات المرفقة
 
-في `.claude/skills/` ثلاث مهارات تُحمَّل تلقائياً عند فتح المجلد في Claude Code:
-`dev-stack-setup` (تركيب Agent Skills و Context7 و Graphify و 21st MCP و Strix)، و`context7-docs` (آخر توثيق للمكتبات)، و`skill-router` (اختيار المهارات المناسبة لكل مهمة).
+في `.claude/skills/` ست مهارات تُحمَّل تلقائياً عند فتح المجلد في Claude Code:
+`dev-stack-setup` (تركيب Agent Skills و Context7 و Graphify و 21st MCP و Strix و claude-mem محلياً وإضافة Ponytail)، و`context7-docs` (آخر توثيق للمكتبات)، و`skill-router` (اختيار المهارات المناسبة لكل مهمة)،
+و`founder` (فحص مشروع أو منتج قبل الصرف: تصويت مجلس، منافسين، لجنة مشترين افتراضيين، نطاق سعر، عرض، أرباح ونقطة تعادل، تسويق، هوية، تشغيل، إطلاق، وخطة بحكم محسوب من الأرقام؛ بأي عملة)، و`ponytail` (أصغر تعديل كود كامل، مع مراجعة التغيير وفحص المشروع وسجل الاختصارات)، و`napkin` (دفتر دروس لكل مشروع بدون أسرار).
+
+`founder` و`ponytail` و`napkin` مأخوذة ومعدّلة من مستودعات برخصة MIT (Jake Schincariol و Dietrich Gebert و blader)، وكل مجلد فيه ملف `LICENSE`.
 
 لاستخدامها في كل المشاريع: `cp -r .claude/skills/* ~/.claude/skills/` ثم أعد تشغيل Claude Code.
 Strix: افحص فقط تطبيقات تملكها أو عندك إذن مكتوب بفحصها.

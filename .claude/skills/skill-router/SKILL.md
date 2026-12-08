@@ -20,9 +20,11 @@ Run this before doing the work on any request.
 | Request about | Skills to look for |
 |---|---|
 | Online store, products, payments, store speed | store MCP tools, `frontend-repos`, SEO skills |
+| Testing a business idea or a new product before stocking it, pricing, margins, break-even, launch plan, business plan | `founder` (pick the stage; set your currency) |
 | Social media posts, Reels, TikTok, Instagram | social-media and design skills |
 | React, TypeScript, website code, system design | `frontend-design`, `context7-docs`, planning/debugging skills |
-| Installing Agent Skills / Context7 / Graphify / 21st MCP / Strix | `dev-stack-setup` |
+| Writing or fixing code with the least code, code review, repo audit, deferred shortcuts | `ponytail` (review / audit / debt are inside it); `napkin` when working inside a repo |
+| Installing Agent Skills / Context7 / Graphify / 21st MCP / Strix / claude-mem / Ponytail plugin | `dev-stack-setup` |
 | Understanding a large codebase, big refactor | `dev-stack-setup` (Graphify section) |
 | New React UI components / sections | `dev-stack-setup` (21st MCP section), `frontend-design` |
 | Security check of your own app before launch | `dev-stack-setup` (Strix section) |
