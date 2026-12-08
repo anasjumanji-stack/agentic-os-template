@@ -41,6 +41,10 @@ These are public Claude Code skills; install the ones you need.
 | Referral / "invite a friend" | `referrals` |
 | Reading results (ROAS, CPA, engagement) | `campaign-analytics`, `social-media-analyzer` |
 | Buyer psychology for a headline or offer | `marketing-psychology` |
+| Product video with generated media, voice and captions | `hypit` (needs the Hypit CLI installed) |
+| Save a competitor's public page to study its layout and offer | `website-downloader` (reference only, never copy their text, photos or design) |
+| Store landing or product page design | `impeccable` |
+| LinkedIn content for a product or the owner's professional profile | `li-post`, `li-carousel`, then `li-human` |
 
 ## Campaign brief (fill before writing)
 Product, goal, audience (age, interests, problem, place), strongest differentiator,

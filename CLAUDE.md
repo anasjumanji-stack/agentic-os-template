@@ -44,9 +44,28 @@ Add, remove or rename agents freely: one row here plus one file in `agents/`.
 - Log decisions in `data/decisions/<YYYY-MM-DD>-<topic>.md` (context, options, choice, why).
 - New ideas or tasks that are not for now go to `data/inbox/`.
 
+## Plugins and subagents
+`.claude/settings.json` registers this repo as the `agentic-os-template` marketplace and enables:
+- From `plugins/`: linkedin-agent (11 `li-*` skills), hypit, liveagent-code-review,
+  agentic-os-tools (website-downloader, freellmapi).
+- From `claude-plugins-official`: feature-dev, pr-review-toolkit, code-simplifier, code-review,
+  commit-commands, agent-sdk-dev, plugin-dev, champion-kit, math-proof.
+
+Subagents those bring: code-explorer, code-architect, code-reviewer, code-simplifier,
+comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-analyzer,
+agent-sdk-verifier-py, agent-sdk-verifier-ts, agent-creator, plugin-validator, skill-reviewer,
+repo-scout, math-proof-judge, math-proof-worker, math-proof-worker-deep.
+`.mcp.json` adds the Context7 docs server (optional key in `CONTEXT7_API_KEY`).
+
+Rules: if `data/profile.md` says the machine is weak, hand work to one subagent at a time.
+Plugins with hooks (code-modernization, security-guidance, hookify, ralph-loop) stay off
+unless the owner says yes.
+
 ## End of session
 Append a short reflection to today's log: what worked, what did not, what to change.
 
 ## Commands
 `/daily-sync` · `/apply-job` · `/study-q` · `/product-research` · `/decision` ·
 `/campaign` · `/post` · `/content-calendar`
+From plugins: `/feature-dev` · `/review-pr` · `/code-review` · `/commit` · `/commit-push-pr` ·
+`/clean_gone` · `/new-sdk-app` · `/math-proof:siege` · `/math-proof:solo` · `/champion-kit:<skill>`

@@ -1,0 +1,6 @@
+{
+  "name": "agentic-os-tools",
+  "description": "Owner's own skills: website-downloader (mirror public pages with wget for reference or backup) and freellmapi (free-tier LLM router for personal scripts and bots).",
+  "version": "1.0.0",
+  "license": "MIT"
+}
