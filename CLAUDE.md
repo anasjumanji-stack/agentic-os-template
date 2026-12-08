@@ -47,7 +47,7 @@ Add, remove or rename agents freely: one row here plus one file in `agents/`.
 ## Plugins and subagents
 `.claude/settings.json` registers this repo as the `agentic-os-template` marketplace and enables:
 - From `plugins/`: linkedin-agent (11 `li-*` skills), hypit, liveagent-code-review,
-  agentic-os-tools (website-downloader, freellmapi, montage-studio), motion-studio (motion-studio router, pixelfx, lemo-opuscar), photo-to-reel (product photo → reel).
+  agentic-os-tools (website-downloader, freellmapi, montage-studio), motion-studio (motion-studio router with earshot SFX and Blender camera moves, pixelfx, lemo-opuscar), photo-to-reel (product photo → reel).
 - From `claude-plugins-official`: feature-dev, pr-review-toolkit, code-simplifier, code-review,
   commit-commands, agent-sdk-dev, plugin-dev, champion-kit, math-proof.
 
