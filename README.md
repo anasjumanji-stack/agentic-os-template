@@ -13,7 +13,7 @@ your request → kernel (CLAUDE.md) → specialist (agents/*.md) → memory (dat
 No database, no server, no API keys. Just Markdown files that Claude Code reads.
 Designed for weak machines too (e.g. 4 GB RAM, no GPU).
 
-**Contents:** [Quick start](#quick-start) · [Agents](#agents) · [Commands](#commands) ·
+**Contents:** [Quick start](#quick-start) · [Agents](#agents) · [Plugins & subagents](#plugins) · [Commands](#commands) ·
 [Memory](#memory) · [Safety rules](#rules) · [Customize](#customize) · [File tree](#tree) ·
 [Skills catalog (1735 skills)](skills-catalog.md)
 
@@ -34,7 +34,7 @@ Designed for weak machines too (e.g. 4 GB RAM, no GPU).
 
 <a id="agents"></a>
 
-## 1. Agents (6)
+## 1. Agents (7)
 
 The kernel picks an agent from the **trigger words** in your request
 (English and Arabic are included; add your own language). If two agents match, they run one after the other.
@@ -59,6 +59,12 @@ The kernel picks an agent from the **trigger words** in your request
 | [**@marketing**](agents/marketing.md) | Campaigns, posts, ad copy and content calendars in your language and dialect. Routes each task to the right public marketing skill. Drafts only; you publish | `data/projects/marketing/` · `data/projects/commerce.md` |
 | [**@commerce**](agents/commerce.md) | Dropshipping, eBay, Amazon and importing: product research, landed cost, margin, break-even, supplier checklists | `data/projects/commerce.md` |
 | [**@trading**](agents/trading.md) | TradingView Pine indicators, strategies and backtests with honest limits. **Tools and education only, never buy/sell advice** | `data/projects/trading.md` |
+
+### 🧭 Decisions
+
+| Agent | What it does | Memory |
+|---|---|---|
+| [**@chief**](agents/chief.md) | Decides for the other agents when there is no clear winner or they conflict, logs why, and hands the task back | `data/decisions/` |
 
 ---
 
@@ -95,6 +101,37 @@ Type them in Claude Code inside this folder. `< >` is required, `[ ]` is optiona
 | Command | Usage | What it does | Agent |
 |---|---|---|---|
 | [`/product-research`](.claude/commands/product-research.md) | `/product-research <product or link> [platform]` | Demand, competitors, landed cost, margin, break-even, risks, and a test / skip verdict | @commerce |
+
+---
+
+<a id="plugins"></a>
+
+## 2b. Plugins and subagents
+
+`.claude/settings.json` registers this repo as the `agentic-os-template` plugin marketplace and
+enables the plugins below once you trust the folder in Claude Code.
+
+| Plugin | Adds | Used by |
+|---|---|---|
+| `linkedin-agent` (`plugins/`) | 11 LinkedIn skills: `li-profile` `li-post` `li-comment` `li-dm` `li-reply` `li-inbox` `li-plan` `li-carousel` `li-repurpose` `li-audit` `li-human` | @jobs, @marketing |
+| `hypit` (`plugins/`) | AI short-video production (needs the Hypit CLI) | @marketing |
+| `liveagent-code-review` (`plugins/`) | Parallel PR / working-tree review | @dev |
+| `agentic-os-tools` (`plugins/`) | `website-downloader` (save a public page for reference) and `freellmapi` (free-tier LLM router for your own scripts) | @commerce, @marketing |
+| `feature-dev` (official) | `/feature-dev` + `code-explorer`, `code-architect`, `code-reviewer` subagents | @dev |
+| `pr-review-toolkit` (official) | `/review-pr` + `code-reviewer`, `code-simplifier`, `comment-analyzer`, `pr-test-analyzer`, `silent-failure-hunter`, `type-design-analyzer` | @dev |
+| `code-simplifier`, `code-review`, `commit-commands` (official) | `code-simplifier` subagent, `/code-review`, `/commit` `/commit-push-pr` `/clean_gone` | @dev |
+| `agent-sdk-dev`, `plugin-dev` (official) | `/new-sdk-app`, SDK verifiers, `agent-creator`, `plugin-validator`, `skill-reviewer` | @dev |
+| `champion-kit`, `math-proof` (official) | Team AI-adoption skills + `repo-scout`; `/math-proof:siege` and `/math-proof:solo` | any |
+
+**Off on purpose** (hooks run on every prompt or tool call): `code-modernization` (usage telemetry,
+off with `CODE_MODERNIZATION_TELEMETRY=0`), `security-guidance`, `hookify`, `ralph-loop`.
+Turn one on with `/plugin install <name>@claude-plugins-official`.
+
+**Plugins not showing?** In Claude Code inside this folder run `/plugin marketplace add ./`, then `/reload-plugins`.
+
+**Dev stack:** `.mcp.json` adds Context7 (current library docs; optional `CONTEXT7_API_KEY`).
+Graphify, 21st MCP and Strix are optional installs; see `.claude/skills/dev-stack-setup`.
+**Skill quality check:** `python scripts/skill_lint.py plugins .claude/skills`.
 
 ---
 
@@ -159,8 +196,13 @@ agentic-os-template/
 ├── README.md / README.ar.md   this guide (English / Arabic)
 ├── skills-catalog.md          1735 Claude Code skills in 19 sections
 ├── LICENSE                    MIT
-├── agents/                    6 specialist agents
-│   ├── jobs.md  study.md  dev.md
+├── .claude/settings.json      enables the plugins and subagents
+├── .claude-plugin/marketplace.json   this repo as a plugin marketplace
+├── .mcp.json                  Context7 docs server
+├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools
+├── scripts/skill_lint.py      skill quality check
+├── agents/                    7 specialist agents
+│   ├── jobs.md  study.md  dev.md  chief.md
 │   └── marketing.md  commerce.md  trading.md
 ├── .claude/commands/          8 slash commands
 │   ├── daily-sync.md  decision.md

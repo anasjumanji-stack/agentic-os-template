@@ -1,0 +1,7 @@
+{
+  "name": "liveagent-code-review",
+  "description": "Review an open GitHub PR or the local working tree with parallel independent reviewers and evidence-based validation (from the LiveAgent project, MIT).",
+  "version": "1.0.0",
+  "repository": "https://github.com/Stack-Cairn/LiveAgent",
+  "license": "MIT"
+}

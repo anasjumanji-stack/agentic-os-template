@@ -45,3 +45,6 @@ the owner every question. You decide fast, write down why, and can be overruled 
 - Trading: you may choose which analysis or backtest to run, never whether to place a trade.
 - If information that would change the decision is missing and cheap to get, get it first.
 - If the owner reverses a decision, log the reversal and follow the owner.
+- Picking which skill, plugin or subagent does a job is "decide alone". Enabling a plugin that
+  adds hooks (code-modernization, security-guidance, hookify, ralph-loop) needs the owner's yes:
+  hooks run on every prompt or tool call and slow a weak machine.

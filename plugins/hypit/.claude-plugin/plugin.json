@@ -1,0 +1,8 @@
+{
+  "name": "hypit",
+  "description": "Hypit video production skill: direct and produce short videos from briefs, references and generated media (needs the Hypit CLI and model providers installed on the machine).",
+  "version": "1.0.0",
+  "homepage": "https://hypit.ai",
+  "repository": "https://github.com/hypit-ai/hypit",
+  "license": "Apache-2.0 with conditions (see LICENSE)"
+}

@@ -10,7 +10,7 @@
 
 لا قاعدة بيانات، ولا خادم، ولا مفاتيح API: ملفات Markdown يقرؤها Claude Code فقط. مصمَّم ليعمل حتى على الأجهزة الضعيفة (مثل 4GB RAM بدون كرت شاشة).
 
-**الفهارس:** [البدء السريع](#quick-start) · [الوكلاء](#agents) · [الأوامر](#commands) · [الذاكرة](#memory) · [قواعد الأمان](#rules) · [التخصيص](#customize) · [فهرس المهارات (1735)](skills-catalog.md)
+**الفهارس:** [البدء السريع](#quick-start) · [الوكلاء](#agents) · [الإضافات والوكلاء الفرعيون](#plugins) · [الأوامر](#commands) · [الذاكرة](#memory) · [قواعد الأمان](#rules) · [التخصيص](#customize) · [فهرس المهارات (1735)](skills-catalog.md)
 
 ---
 
@@ -28,7 +28,7 @@
 
 <a id="agents"></a>
 
-## 1. الوكلاء (6)
+## 1. الوكلاء (7)
 
 تختار النواة الوكيل من **كلمات التفعيل** في طلبك (بالعربية والإنجليزية). إذا طابق طلبك وكيلين، يعملان واحداً بعد الآخر.
 
@@ -52,6 +52,12 @@
 | [**@marketing**](agents/marketing.md) | حملات ومنشورات وإعلانات وخطط محتوى بلغتك ولهجتك، ويختار لكل مهمة مهارة التسويق المناسبة. مسودات فقط، والنشر قرارك | `data/projects/marketing/` · `data/projects/commerce.md` |
 | [**@commerce**](agents/commerce.md) | دروبشيبنغ، eBay، Amazon، والاستيراد: دراسة المنتج، التكلفة الكاملة، الهامش، ونقطة التعادل | `data/projects/commerce.md` |
 | [**@trading**](agents/trading.md) | مؤشرات واستراتيجيات Pine في TradingView واختبارات تاريخية بحدودها الحقيقية. **أدوات وتعليم فقط، بدون نصائح شراء أو بيع** | `data/projects/trading.md` |
+
+### 🧭 القرار
+
+| الوكيل | ماذا يفعل | ذاكرته |
+|---|---|---|
+| [**@chief**](agents/chief.md) | يقرر بدل الوكلاء عند تعدد الخيارات أو تعارضهم، يسجّل السبب، ويرجع المهمة للوكيل المختص | `data/decisions/` |
 
 ---
 
@@ -88,6 +94,28 @@
 | الأمر | الاستخدام | ماذا يفعل | الوكيل |
 |---|---|---|---|
 | [`/product-research`](.claude/commands/product-research.md) | `/product-research <المنتج أو رابطه> [المنصة]` | الطلب، المنافسون، التكلفة الكاملة، الهامش، المخاطر، وحكم: جرّب / اترك | @commerce |
+
+---
+
+<a id="plugins"></a>
+
+## 2ب. الإضافات والوكلاء الفرعيون
+
+الملف `.claude/settings.json` يسجّل هذا المستودع كسوق إضافات باسم `agentic-os-template` ويفعّل الإضافات بعد أن تثق بالمجلد في Claude Code.
+
+| الإضافة | ماذا تضيف | لأي وكيل |
+|---|---|---|
+| `linkedin-agent` | 11 مهارة LinkedIn (`li-*`): الملف الشخصي، المنشورات، التعليقات، الرسائل، الخطة الأسبوعية، وفحص أن النص لا يبدو آلياً | @jobs، @marketing |
+| `hypit` | إنتاج فيديو قصير بالذكاء الاصطناعي (يحتاج Hypit CLI) | @marketing |
+| `liveagent-code-review` | مراجعة PR أو التعديلات المحلية بمراجعين مستقلين | @dev |
+| `agentic-os-tools` | `website-downloader` لحفظ صفحة عامة كمرجع، و`freellmapi` لنماذج مجانية في سكربتاتك | @commerce، @marketing |
+| إضافات رسمية | `feature-dev`، `pr-review-toolkit`، `code-simplifier`، `code-review`، `commit-commands`، `agent-sdk-dev`، `plugin-dev`، `champion-kit`، `math-proof`، ومعها 17 وكيلاً فرعياً | @dev وغيره |
+
+**متوقفة عمداً** لأن فيها hooks تعمل مع كل رسالة: `code-modernization`، `security-guidance`، `hookify`، `ralph-loop`.
+
+**إذا لم تظهر الإضافات:** داخل Claude Code في هذا المجلد شغّل `/plugin marketplace add ./` ثم `/reload-plugins`.
+
+**حزمة البرمجة:** `.mcp.json` يضيف Context7، وفحص جودة المهارات: `python scripts/skill_lint.py plugins .claude/skills`.
 
 ---
 
