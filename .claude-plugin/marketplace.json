@@ -41,6 +41,11 @@
       "name": "plugin-pack-25",
       "source": "./plugins/plugin-pack-25",
       "description": "The 25 free Claude Code plugins from the '25 plugins' reel (Ponytail, Unslop, egm, Agent Reach, Claude Code Setup + 20): router skill, Windows/macOS/Linux installers with tested on/off states, check mode."
+    },
+    {
+      "name": "store-marketing-kit",
+      "source": "./plugins/store-marketing-kit",
+      "description": "Claude as a store's marketing employee: Metricool post scheduling (Facebook, Instagram, YouTube, TikTok), customer-reply agent (ManyChat/WhatsApp), browser email campaigns, Meta Ads and sales reports, creator-watch routine."
     }
   ]
 }
