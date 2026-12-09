@@ -1,0 +1,20 @@
+{
+  "name": "plugin-pack-25",
+  "description": "The 25 free Claude Code plugins from the '25 plugins' reel, checked and installed in one go: Ponytail, Unslop, Elephant-Goldfish (egm), Agent Reach, Claude Code Setup, superpowers, feature-dev, code-review, security-guidance and 16 more. A router skill that picks and chains them, Windows and macOS/Linux installers that put each plugin in a tested on/off state, and a check mode.",
+  "version": "1.0.0",
+  "author": {
+    "name": "agentic-os-template contributors"
+  },
+  "license": "MIT (own files); each installed plugin keeps its own licence, see THIRD_PARTY.md",
+  "keywords": [
+    "plugins",
+    "ponytail",
+    "unslop",
+    "egm",
+    "agent-reach",
+    "superpowers",
+    "code-review",
+    "security",
+    "installer"
+  ]
+}
