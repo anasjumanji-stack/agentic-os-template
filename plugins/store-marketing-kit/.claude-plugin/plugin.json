@@ -1,0 +1,19 @@
+{
+  "name": "store-marketing-kit",
+  "version": "1.0.0",
+  "description": "Claude as a marketing employee for an online store: schedule posts on Facebook, Instagram, YouTube and TikTok (Metricool), a customer-reply agent in the owner's voice (ManyChat or WhatsApp), browser email campaigns, Meta Ads and sales reports, and a creator-watch routine that keeps the skills current.",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "social-media",
+    "metricool",
+    "manychat",
+    "mailchimp",
+    "meta-ads",
+    "ecommerce",
+    "skill"
+  ],
+  "author": {
+    "name": "store-marketing-kit contributors"
+  }
+}

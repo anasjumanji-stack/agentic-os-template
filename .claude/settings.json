@@ -23,7 +23,8 @@
     "plugin-dev@claude-plugins-official": true,
     "champion-kit@claude-plugins-official": true,
     "math-proof@claude-plugins-official": true,
-    "plugin-pack-25@agentic-os-template": true
+    "plugin-pack-25@agentic-os-template": true,
+    "store-marketing-kit@agentic-os-template": true
   },
   "env": {
     "PONYTAIL_DEFAULT_MODE": "off"

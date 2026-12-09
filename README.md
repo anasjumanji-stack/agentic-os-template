@@ -120,6 +120,7 @@ enables the plugins below once you trust the folder in Claude Code.
 | `motion-studio` (`plugins/`) | Motion studio from 7 free GitHub tools: Video ShotCraft, librosa beat cuts, pixelfx effects, Manim explainers (Arabic OK), React Three Rapier physics, Blender MCP turntables, Lemo-Opuscar film styles; tested scripts + the `pixelfx` and `lemo-opuscar` skills | @marketing |
 | `photo-to-reel` (`plugins/`) | Turn product photos into Reels, TikToks and Shorts, free and offline: cutout, 8 staged scenes, 8 camera shots (reveal, close-up light sweep, orbit, float, drop...), hook, price and CTA in Arabic or English, 9:16 / 4:5 / 1:1 / 16:9. [Demo and docs](plugins/photo-to-reel/README.md) | @marketing, @commerce |
 | `plugin-pack-25` (`plugins/`) | The 25 free Claude Code plugins from the "25 plugins" reel: router skill (which plugin for which task, chains, on/off reasons) + Windows (`install.ps1`) and macOS/Linux (`install.sh`) installers that put 13 on and 11 off at user scope, plus Agent Reach; `-Check` / `--check` mode | @dev, any |
+| `store-marketing-kit` (`plugins/`) | Claude as a store's marketing employee: schedule posts on Facebook, Instagram, YouTube and TikTok at the best times (Metricool), a customer-reply agent in your own voice (ManyChat or WhatsApp), browser email campaigns, campaign and sales reports with Meta's official ads connector, and a creator-watch routine. [Details](plugins/store-marketing-kit/README.md) | @marketing |
 | `feature-dev` (official) | `/feature-dev` + `code-explorer`, `code-architect`, `code-reviewer` subagents | @dev |
 | `pr-review-toolkit` (official) | `/review-pr` + `code-reviewer`, `code-simplifier`, `comment-analyzer`, `pr-test-analyzer`, `silent-failure-hunter`, `type-design-analyzer` | @dev |
 | `code-simplifier`, `code-review`, `commit-commands` (official) | `code-simplifier` subagent, `/code-review`, `/commit` `/commit-push-pr` `/clean_gone` | @dev |
@@ -202,7 +203,7 @@ agentic-os-template/
 ├── .claude/settings.json      enables the plugins and subagents
 ├── .claude-plugin/marketplace.json   this repo as a plugin marketplace
 ├── .mcp.json                  Context7, Playwright and Figma
-├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools, motion-studio, photo-to-reel, plugin-pack-25
+├── plugins/                   linkedin-agent, hypit, liveagent-code-review, agentic-os-tools, motion-studio, photo-to-reel, plugin-pack-25, store-marketing-kit
 ├── scripts/skill_lint.py      skill quality check
 ├── agents/                    7 specialist agents
 │   ├── jobs.md  study.md  dev.md  chief.md
