@@ -49,6 +49,12 @@ These are public Claude Code skills; install the ones you need.
 | Store landing or product page design | `impeccable` |
 | LinkedIn content for a product or the owner's professional profile | `li-post`, `li-carousel`, then `li-human` |
 
+| Schedule posts on Facebook, Instagram, YouTube Shorts, TikTok at each network's best time | `social-autopilot` (Metricool connector; drafts "for review", the owner approves each batch) |
+| Auto-replies to customer DMs and WhatsApp in the owner's voice | `customer-reply-agent` (knowledge base built from the store) |
+| Email to customers who opted in | `browser-email-campaign` (stops at Send) |
+| Campaign or store numbers report, Meta Ads connector | `ads-and-reports` |
+| Follow a creator and turn new posts into skill updates | `creator-watch` (`data/watch/`) |
+
 ## Campaign brief (fill before writing)
 Product, goal, audience (age, interests, problem, place), strongest differentiator,
 budget and duration, channels, tone. Pre-fill from the context file; ask only for what is missing.

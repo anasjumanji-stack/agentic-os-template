@@ -47,7 +47,9 @@ Add, remove or rename agents freely: one row here plus one file in `agents/`.
 ## Plugins and subagents
 `.claude/settings.json` registers this repo as the `agentic-os-template` marketplace and enables:
 - From `plugins/`: linkedin-agent (11 `li-*` skills), hypit, liveagent-code-review,
-  agentic-os-tools (website-downloader, freellmapi, montage-studio), motion-studio (motion-studio router with earshot SFX and Blender camera moves, pixelfx, lemo-opuscar), photo-to-reel (product photo → reel).
+  agentic-os-tools (website-downloader, freellmapi, montage-studio), motion-studio (motion-studio router with earshot SFX and Blender camera moves, pixelfx, lemo-opuscar), photo-to-reel (product photo → reel),
+  plugin-pack-25 (router over the 25 free Claude Code plugins from the reel; installers in its `scripts/`),
+  store-marketing-kit (social-autopilot, customer-reply-agent, browser-email-campaign, ads-and-reports, creator-watch).
 - From `claude-plugins-official`: feature-dev, pr-review-toolkit, code-simplifier, code-review,
   commit-commands, agent-sdk-dev, plugin-dev, champion-kit, math-proof.
 
@@ -61,6 +63,11 @@ starts only when a tool is called) and Figma (remote server; sign in once with `
 Rules: if `data/profile.md` says the machine is weak, hand work to one subagent at a time.
 Plugins with hooks (code-modernization, security-guidance, hookify, ralph-loop) stay off
 unless the owner says yes.
+plugin-pack-25's installer adds 13 plugins at user scope (ponytail, unslop, egm, claude-code-setup, frontend-design,
+claude-md-management, skill-creator, session-report and the review/commit set) plus the Agent Reach CLI, and leaves
+superpowers, security-guidance, hookify, claude-security, serena, chrome-devtools-mcp, github, firecrawl installed
+but off. In this folder `PONYTAIL_DEFAULT_MODE=off` keeps Ponytail out of exam answers and posts; @dev turns it on
+with `/ponytail:ponytail full`.
 
 ## End of session
 Append a short reflection to today's log: what worked, what did not, what to change.

@@ -20,7 +20,7 @@ The first cutout downloads the background-removal model (about 170 MB). Without 
 ## How to work (the director)
 
 1. **Brief.** Get what is already known before asking: the product, who buys it, the one benefit to show, price, call to action, language of the buyers, platform. Defaults: 9:16 reel, about 8 seconds, the buyers' language.
-2. **Photos.** Sharp, product fully in frame, plain background if possible. One photo is cut into three shots automatically (reveal, close-up with light sweep, orbit). Two to five photos give one shot each.
+2. **Photos.** Sharp, product fully in frame, plain background if possible. One photo is cut into three shots automatically (reveal, close-up with light sweep, orbit). Two to five photos give one shot each. Lifestyle photos (product in use, busy background, several objects) need `--no-cutout` or `"cutout": false`: the cutout keeps the most obvious object, which may not be the product.
 3. **Style.** Pick the scene from the table below, or pass your own scene image with `--bg`.
 4. **Words.** Hook of at most 7 words that states the benefit or a curiosity ("Your car, finally tidy"), call to action of 2-3 words ("Shop now", "اطلب الآن"), price as the shop shows it. Never claim a feature the product does not have.
 5. **First frame sells.** Start with `reveal`, `push-in` or `closeup` so the product is on screen from frame one; keep `drop` for later shots.

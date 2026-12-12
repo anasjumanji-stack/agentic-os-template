@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "checked": "2026-12-09",
+  "marketplaces": [
+    { "name": "claude-plugins-official", "source": "anthropics/claude-plugins-official" },
+    { "name": "ponytail", "source": "DietrichGebert/ponytail" },
+    { "name": "heydamir", "source": "heydamir/unslop" },
+    { "name": "egm", "source": "google/elephant-goldfish-model" }
+  ],
+  "plugins": [
+    { "id": "ponytail@ponytail", "state": "on", "group": "code", "why": "smallest code that works; 3 tiny Node hooks, no network" },
+    { "id": "unslop@heydamir", "state": "on", "group": "design", "why": "fixes AI-looking UI, has RTL notes" },
+    { "id": "egm@egm", "state": "on", "group": "plan", "why": "design doc + fresh-eyes review before code" },
+    { "id": "claude-code-setup@claude-plugins-official", "state": "on", "group": "setup", "why": "read-only automation recommendations" },
+    { "id": "superpowers@claude-plugins-official", "state": "off", "group": "plan", "why": "its SessionStart rules push brainstorm-first on every task; clashes with other workflow plugins (e.g. agent-skills); turn on per project" },
+    { "id": "frontend-design@claude-plugins-official", "state": "on", "group": "design", "why": "distinctive UI" },
+    { "id": "code-review@claude-plugins-official", "state": "on", "group": "review", "why": "/code-review" },
+    { "id": "feature-dev@claude-plugins-official", "state": "on", "group": "code", "why": "/feature-dev end to end" },
+    { "id": "code-simplifier@claude-plugins-official", "state": "on", "group": "review", "why": "tidies recent code" },
+    { "id": "pr-review-toolkit@claude-plugins-official", "state": "on", "group": "review", "why": "/review-pr with 6 agents" },
+    { "id": "commit-commands@claude-plugins-official", "state": "on", "group": "git", "why": "/commit, /commit-push-pr" },
+    { "id": "claude-md-management@claude-plugins-official", "state": "on", "group": "setup", "why": "/revise-claude-md" },
+    { "id": "skill-creator@claude-plugins-official", "state": "on", "group": "setup", "why": "build and test skills" },
+    { "id": "session-report@claude-plugins-official", "state": "on", "group": "setup", "why": "token and cache report from local files" },
+    { "id": "security-guidance@claude-plugins-official", "state": "off", "group": "security", "why": "hooks on every edit and an Opus review at every turn end: uses plan limits; turn on for launch reviews" },
+    { "id": "hookify@claude-plugins-official", "state": "off", "group": "setup", "why": "Python hook on every tool call; turn on when a rule is needed" },
+    { "id": "claude-security@claude-plugins-official", "state": "off", "group": "security", "why": "17 agents + Bash hook; turn on for a scan" },
+    { "id": "context7@claude-plugins-official", "state": "off", "group": "docs", "why": "Agentic OS .mcp.json already has Context7; turn on in other projects" },
+    { "id": "playwright@claude-plugins-official", "state": "off", "group": "browser", "why": "Agentic OS .mcp.json already has Playwright; turn on in other projects" },
+    { "id": "figma@claude-plugins-official", "state": "off", "group": "design", "why": "Agentic OS .mcp.json already has Figma; needs a Figma sign-in" },
+    { "id": "chrome-devtools-mcp@claude-plugins-official", "state": "off", "group": "browser", "why": "starts a Node MCP server; turn on to debug a live page" },
+    { "id": "serena@claude-plugins-official", "state": "off", "group": "code", "why": "uvx + language servers: heavy on 4 GB; turn on for big refactors" },
+    { "id": "github@claude-plugins-official", "state": "off", "group": "git", "why": "needs GITHUB_PERSONAL_ACCESS_TOKEN in the environment" },
+    { "id": "firecrawl@claude-plugins-official", "state": "off", "group": "web", "why": "needs a Firecrawl account and key" }
+  ],
+  "cli": [
+    {
+      "name": "agent-reach",
+      "state": "on",
+      "group": "web",
+      "source": "https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip",
+      "why": "reads web, YouTube, GitHub, RSS for free; default channels need no login"
+    }
+  ]
+}
