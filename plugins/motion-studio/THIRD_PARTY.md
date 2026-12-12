@@ -12,6 +12,8 @@
 | Manim Community | pip | github.com/ManimCommunity/manim | MIT | no |
 | React Three Fiber / Drei / Rapier | npm, in `assets/r3f-rapier` | github.com/pmndrs | MIT | no |
 | Blender MCP (`mcp-for-blender`) | uvx | github.com/ahujasid/blender-mcp | MIT | no |
+| earshot | pip from GitHub, or its own plugin | github.com/Leonxlnx/earshot | MIT, (c) 2026 Leon Lin; sounds it makes are the user's | no, fetched on demand; `sfx_on_cuts.py` copies its `launch` preset numbers (sound ids, offsets, levels) |
+| Blender Skills | its own plugin, or cloned by `setup.sh blenderskills` | github.com/arjun988/blender-skills | MIT, (c) 2026 blender-skills contributors | no, fetched on demand |
 | Blender | system install | blender.org | GPL | no |
 
 Credit lines asked for by Lemo-Opuscar: "Lemo-Opuscar by Lemomo (LemoLab)", https://github.com/lemomo-ai/lemo-opuscar,
