@@ -1,7 +1,21 @@
 {
   "name": "motion-studio",
-  "description": "Motion studio from 7 free GitHub tools: Video ShotCraft (Remotion promo shots), librosa (cut on the beat), pixelfx (244 pixel-art effects), Manim (3Blue1Brown-style explainers, Arabic OK), React Three Rapier (3D physics, frame-exact capture), Blender MCP (3D scenes, product turntables) and Lemo-Opuscar (~100 film styles). Router skill with tested scripts, plus the upstream pixelfx and lemo-opuscar skills.",
-  "version": "1.0.0",
+  "description": "Motion studio from 9 free GitHub tools: Video ShotCraft (Remotion promo shots), librosa (cut on the beat), earshot (sound effects made in code, placed on the cuts), pixelfx (244 pixel-art effects), Manim (3Blue1Brown-style explainers, Arabic OK), React Three Rapier (3D physics, frame-exact capture), Blender MCP + Blender Skills (94 Blender skills; product turntable and 5 camera moves) and Lemo-Opuscar (99 film styles). Router skill with tested scripts, plus the upstream pixelfx and lemo-opuscar skills.",
+  "version": "1.1.0",
   "license": "MIT (own code); bundled skills keep their licences, see THIRD_PARTY.md",
-  "keywords": ["video", "motion-graphics", "remotion", "librosa", "manim", "blender", "rapier", "pixel-art", "reels"]
+  "keywords": [
+    "blender",
+    "camera-moves",
+    "earshot",
+    "librosa",
+    "manim",
+    "motion-graphics",
+    "pixel-art",
+    "rapier",
+    "reels",
+    "remotion",
+    "sfx",
+    "sound-effects",
+    "video"
+  ]
 }

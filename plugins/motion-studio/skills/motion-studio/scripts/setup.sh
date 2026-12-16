@@ -1,6 +1,6 @@
 #!/bin/sh
-# Motion Studio: get any of the 7 tools ready in a Linux workspace (cloud session or WSL).
-#   sh setup.sh shotcraft pixelfx opuscar librosa manim blender r3f ffmpeg7     (any subset, or: all)
+# Motion Studio: get any of the 9 tools ready in a Linux workspace (cloud session or WSL).
+#   sh setup.sh shotcraft pixelfx opuscar librosa manim blender blenderskills earshot r3f ffmpeg7   (any subset, or: all)
 # Libraries are cloned into $MOTION_HOME (default ~/motion-studio-libs). Prints KEY=path lines at the end.
 # Safe to run again: it updates clones and skips what is already installed.
 set -e
@@ -31,7 +31,7 @@ ffmpeg7() {
 }
 
 for t in "$@"; do
-  [ "$t" = all ] && set -- shotcraft pixelfx opuscar librosa manim blender r3f ffmpeg7 && break
+  [ "$t" = all ] && set -- shotcraft pixelfx opuscar librosa manim blender blenderskills earshot r3f ffmpeg7 && break
 done
 
 for t in "$@"; do case "$t" in
@@ -60,11 +60,23 @@ for t in "$@"; do case "$t" in
   blender)
     command -v blender >/dev/null || apt_get blender || echo "! install Blender yourself (blender.org); headless needs the blender binary"
     OUT="$OUT\nBLENDER=$(command -v blender || echo missing)" ;;
+  blenderskills)
+    clone arjun988/blender-skills "$MOTION_HOME/blender-skills"   # 94 skills; they run through Blender MCP
+    OUT="$OUT\nBLENDER_SKILLS=$MOTION_HOME/blender-skills/.claude/skills" ;;
+  earshot)
+    # base install only: makes sounds, no models (the listen extra adds ~2 GB of models)
+    V="$MOTION_HOME/earshot-venv"
+    if [ ! -x "$V/bin/earshot" ]; then
+      python3 -m venv "$V" 2>/dev/null || { apt_get python3-venv; python3 -m venv "$V"; }
+      "$V/bin/python" -m pip install -q "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot"
+    fi
+    ln -sf "$V/bin/earshot" "$BIN/earshot"
+    OUT="$OUT\nEARSHOT=$BIN/earshot (put $BIN on PATH)" ;;
   r3f)
     python3 -c "import playwright" 2>/dev/null || $PIP playwright
     command -v google-chrome >/dev/null || command -v chromium >/dev/null || python3 -m playwright install chromium >/dev/null
     OUT="$OUT\nR3F_TEMPLATE=$SKILL/assets/r3f-rapier" ;;
   ffmpeg7) ffmpeg7 ;;
-  *) echo "unknown tool: $t (shotcraft pixelfx opuscar librosa manim blender r3f ffmpeg7 all)"; exit 1 ;;
+  *) echo "unknown tool: $t (shotcraft pixelfx opuscar librosa manim blender blenderskills earshot r3f ffmpeg7 all)"; exit 1 ;;
 esac; done
 printf "$OUT\n" | sed '/^$/d'
