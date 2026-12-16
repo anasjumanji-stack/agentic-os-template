@@ -106,6 +106,21 @@ def import_model(path):
     return root
 
 
+def action_fcurves(obj):
+    """Read keyframes on Blender 5+ and older Blender releases."""
+    animation = obj.animation_data
+    if not animation or not animation.action:
+        return ()
+    action = animation.action
+    legacy_curves = getattr(action, "fcurves", None)
+    if legacy_curves is not None:
+        return legacy_curves
+    from bpy_extras.anim_utils import action_get_channelbag_for_slot
+    slot = animation.action_slot
+    channelbag = action_get_channelbag_for_slot(action, slot) if slot else None
+    return channelbag.fcurves if channelbag else ()
+
+
 def build(a):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene
@@ -186,7 +201,7 @@ def build(a):
     pivot.keyframe_insert("rotation_euler", frame=1)
     pivot.rotation_euler = (0, 0, math.radians(360))
     pivot.keyframe_insert("rotation_euler", frame=n + 1)
-    for fc in (pivot.animation_data.action.fcurves if pivot.animation_data else []):
+    for fc in action_fcurves(pivot):
         for k in fc.keyframe_points:
             k.interpolation = "LINEAR"
     return sc
