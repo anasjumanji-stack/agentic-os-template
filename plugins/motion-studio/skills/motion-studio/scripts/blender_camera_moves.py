@@ -94,6 +94,21 @@ def parse():
     return a
 
 
+def action_fcurves(obj):
+    """Read keyframes on Blender 5+ and older Blender releases."""
+    animation = obj.animation_data
+    if not animation or not animation.action:
+        return ()
+    action = animation.action
+    legacy_curves = getattr(action, "fcurves", None)
+    if legacy_curves is not None:
+        return legacy_curves
+    from bpy_extras.anim_utils import action_get_channelbag_for_slot
+    slot = animation.action_slot
+    channelbag = action_get_channelbag_for_slot(action, slot) if slot else None
+    return channelbag.fcurves if channelbag else ()
+
+
 def apply(a):
     import bpy
     sc = bpy.context.scene
@@ -120,7 +135,7 @@ def apply(a):
         pivot.rotation_euler = (0, 0, math.radians(360))
         pivot.keyframe_insert("rotation_euler", frame=frames + 1)
     for ob in (cam, pivot):
-        for fc in ob.animation_data.action.fcurves:
+        for fc in action_fcurves(ob):
             for k in fc.keyframe_points:
                 k.interpolation = "LINEAR"  # the easing is already in the keys
     sc.frame_start, sc.frame_end = 1, frames
